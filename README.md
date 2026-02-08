@@ -24,3 +24,7 @@
 ## License
 
 MIT
+
+## Deployment
+
+- **Celo Sepolia**: `0x263ae58fbFF7A2a141b6Bedde426704f3B5f517B`
